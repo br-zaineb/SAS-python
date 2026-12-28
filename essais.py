@@ -1,6 +1,7 @@
 """a=input("Entrez  un nombre : ")
 print(a)
-print(a*2)"""
+print(a*2)
+"""
 
 a=1
 b=2
