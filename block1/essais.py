@@ -1,4 +1,5 @@
-"""a=input("Entrez  un nombre : ")
+"""
+a=input("Entrez  un nombre : ")
 print(a)
 print(a*2)
 """
