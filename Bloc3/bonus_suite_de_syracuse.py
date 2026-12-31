@@ -6,7 +6,8 @@ while D!=1 :
         D=D//2
     else :
         D=D*3+1
+        max=D
         
-print (i ,"étapes,")   
+print (i ,"étapes, max" ,max)   
     
     
