@@ -4,6 +4,7 @@ def prix_course(compteur, heure) :
         return compteur * 1.5
     else :
         return compteur
+    
 print(prix_course(10, 6))
 
     
