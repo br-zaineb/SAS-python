@@ -6,10 +6,13 @@ def factorielle(n):
     return f
 
 def est_carre_parfait(nombre):
-    
-    for i in range (0,nombre):
-        i+=1
+    if nombre==0 or nombre==1:
+        r=True
+               
+    for i in range (1,nombre):
         c=nombre//i
+        i+=1
+        
         if nombre == c*c:
            r=True
            break
@@ -18,5 +21,5 @@ def est_carre_parfait(nombre):
     return r
            
    
-print (factorielle(5))
-print(est_carre_parfait(49))
+print (factorielle(0))
+print(est_carre_parfait(1))
